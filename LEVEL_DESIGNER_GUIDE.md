@@ -437,6 +437,7 @@ Klicke im Level-Auswählen-Menü "Eigene Levels" auf `+` und gib folgende Daten 
 
 ### Schritt 2: Aufgabe
 
+Gehe in den Level Designer des neu erzeugte Level-Entwurfs "Der einfache Rechner (Entwurf)" mit `✎`.  
 Kopiere folgenden Text in das Feld **Aufgabe**:
 
 ```
@@ -458,7 +459,7 @@ Beispiel: {|return a + b;|}
 
 ### Schritt 4: UML / Diagramm
 
-Füge diesen Code in das Feld **UML/Diagramme (PlantUML)** ein und klicke auf den **Vorschau-Button** (das kleine Bild-Icon über dem Textfeld):
+Füge diesen Code in das Feld **UML/Diagramme (PlantUML)** ein und klicke auf den **Vorschau-Button** (das kleine Zauberstab-Icon über dem Textfeld):
 
 ```plantuml
 @startuml
