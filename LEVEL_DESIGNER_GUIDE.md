@@ -430,7 +430,7 @@ Folge diesen Schritten und kopiere den Code exakt in die entsprechenden Felder i
 
 ### Schritt 1: Metadaten
 
-Klicke im Menü "Eigene Levels" auf `+` und gib folgende Daten ein:
+Klicke im Level-Auswählen-Menü "Eigene Levels" auf `+` und gib folgende Daten ein:
 
 - **Name:** Der einfache Rechner
 - **Autor:** (Dein Name)
