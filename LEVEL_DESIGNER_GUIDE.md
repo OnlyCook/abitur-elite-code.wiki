@@ -554,7 +554,7 @@ private static bool ValidateLevel(Assembly assembly, out string feedback)
 
 Falls du die fertigen Beispiel-Dateien direkt verwenden möchtest:
 
-- **[Der einfache Rechner.elitelvl](./assets/Der%20einfache%20Rechner.elitelvl)** - Die exportierte, spielbare Version
-- **[Der einfache Rechner.elitelvldraft](./assets/Der%20einfache%20Rechner.elitelvldraft)** - Die Entwurfs-Datei zum Bearbeiten im Designer
+- **[Der einfache Rechner.elitelvl](https://github.com/OnlyCook/abitur-elite-code/blob/main/assets/example-custom-levels/Der%20einfache%20Rechner.elitelvl)** - Die exportierte, spielbare Version
+- **[Der einfache Rechner.elitelvldraft](https://github.com/OnlyCook/abitur-elite-code/blob/main/assets/example-custom-levels/Der%20einfache%20Rechner.elitelvldraft)** - Die Entwurfs-Datei zum Bearbeiten im Designer
 
 Lege die heruntergeladenen Dateien einfach in deinen `levels`-Ordner.
