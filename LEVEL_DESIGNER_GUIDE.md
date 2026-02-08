@@ -545,7 +545,7 @@ private static bool ValidateLevel(Assembly assembly, out string feedback)
 ### Schritt 8: Testen & Exportieren
 
 1. Gehe sicher, dass du im **Musterlösung / Test-Code** Fenster (Schritt 6) bist oder es zumindest befüllt hast.
-2. Klicke auf den großen grünen **"▸ AUSFÜHREN"** Button unten rechts.
+2. Klicke auf den großen grünen `▸ AUSFÜHREN` Button oben rechts.
 3. Die Konsole sollte jetzt grün anzeigen: `✓ DESIGNER TEST BESTANDEN`.
 4. Der Button **Exportieren** (grün, oben links im Designer-Tab) ist jetzt aktiv. Klicke darauf.
 5. Fertig! Du hast eine `.elitelvl` Datei im `levels`-Ordner erstellt, die du jetzt verschicken kannst.
