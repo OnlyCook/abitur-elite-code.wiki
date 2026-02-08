@@ -459,7 +459,7 @@ Beispiel: {|return a + b;|}
 
 ### Schritt 4: UML / Diagramm
 
-Füge diesen Code in das Feld **UML/Diagramme (PlantUML)** ein und klicke auf den **Vorschau-Button** (das kleine Zauberstab-Icon über dem Textfeld):
+Füge diesen Code in das Feld **Haupt** bei "UML/Diagramme (PlantUML)" ein und klicke auf den **Vorschau-Button** (das kleine Zauberstab-Icon über dem Textfeld):
 
 ```plantuml
 @startuml
