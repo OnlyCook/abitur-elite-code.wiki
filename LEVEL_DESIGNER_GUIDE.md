@@ -438,7 +438,7 @@ Klicke im Level-Auswählen-Menü "Eigene Levels" auf `+` und gib folgende Daten 
 ### Schritt 2: Aufgabe
 
 Gehe in den Level Designer des neu erzeugte Level-Entwurfs "Der einfache Rechner (Entwurf)" mit `✎`.  
-Kopiere folgenden Text in das Feld **Aufgabe**:
+Kopiere dann folgenden Text in das Feld **Aufgabe**:
 
 ```
 Erstelle eine Klasse [Rechner], die grundlegende mathematische Operationen durchführen kann.
