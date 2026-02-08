@@ -549,3 +549,12 @@ private static bool ValidateLevel(Assembly assembly, out string feedback)
 3. Die Konsole sollte jetzt grün anzeigen: `✓ DESIGNER TEST BESTANDEN`.
 4. Der Button **Exportieren** (grün, oben links im Designer-Tab) ist jetzt aktiv. Klicke darauf.
 5. Fertig! Du hast eine `.elitelvl` Datei im `levels`-Ordner erstellt, die du jetzt verschicken kannst.
+
+### Beispiel-Dateien herunterladen
+
+Falls du die fertigen Beispiel-Dateien direkt verwenden möchtest:
+
+- **[Der einfache Rechner.elitelvl](./assets/Der%20einfache%20Rechner.elitelvl)** - Die exportierte, spielbare Version
+- **[Der einfache Rechner.elitelvldraft](./assets/Der%20einfache%20Rechner.elitelvldraft)** - Die Entwurfs-Datei zum Bearbeiten im Designer
+
+Lege die heruntergeladenen Dateien einfach in deinen `levels`-Ordner.
