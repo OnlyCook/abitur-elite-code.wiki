@@ -8,3 +8,4 @@ Dokumentation, Guides & Hilfestellungen
 
 ## Inhalt
 - [Level Designer Dokumentation](LEVEL_DESIGNER_GUIDE)
+- [Level Erstellung mit KI](AI_LEVEL_CREATION_GUIDE)
