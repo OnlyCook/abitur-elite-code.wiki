@@ -29,7 +29,7 @@ Wenn du ein bestimmtes Thema (z. B. Arrays, Schleifen oder Listen) üben möchte
 
 **Beispiel-Eingabe an die KI:**
 
-> "Erstelle mir ein einfaches Level, in dem ich eine while-Schleife nutzen muss, um alle geraden Zahlen bis 20 zu addieren."
+> Erstelle mir ein einfaches Level, in dem ich eine while-Schleife nutzen muss, um alle geraden Zahlen bis 20 zu addieren.
 
 Die KI erstellt daraufhin eine `.elitelvldraft`-Struktur, die du importieren kannst.
 
@@ -155,6 +155,8 @@ Acknowledge this prompt by saying: "Abitur Elite Code Designer ready. Please tel
 
 ## Wie importiere ich das Level?
 
+### Schnellmethode (Zauberstab-Symbol)
+
 1. Kopiere den JSON-Code, den die KI generiert hat.
 
 2. Erstelle eine neue Datei auf deinem PC mit der Endung `.elitelvldraft` (z.B. `MeinLevel.elitelvldraft`).
@@ -163,14 +165,108 @@ Acknowledge this prompt by saying: "Abitur Elite Code Designer ready. Please tel
 
 4. Verschiebe die Datei in den `levels` Ordner der App.
 
-5. Öffne die App, gehe zu "Eigene Levels" und klicke auf das Stift-Symbol (`✎`) beim Entwurf.
+5. Öffne die App und gehe zu **"Eigene Levels"**.
 
-6. Scrolle nach unten und bei der TextBox "Musterlösung / Test-Code (Wird nicht exportiert)" drücke rechts auf das Pfeil-Symbol.
+6. Dein Level-Entwurf sollte nun erscheinen. Klicke auf das **Zauberstab-Symbol** auf dem Level-Entwurf.
 
-7. Nun erscheint ein großer grüner `▸ AUSFÜHREN` Button oben rechts, klicke diesen.
+7. **Erfolg:** Das Level wurde automatisch als `.elitelvl` Datei exportiert und kann sofort geöffnet werden!
 
-8. Die Konsole sollte jetzt grün anzeigen: `✓ DESIGNER TEST BESTANDEN` (falls nicht sondern beispielweise `KOMPILIERFEHLER: ...` sage es der KI).
+8. **Bei Fehler:** Erscheint stattdessen ein **X-Symbol**, gab es Probleme beim Export. Nutze in diesem Fall die [Alternative Methode](#-alternative-methode-manueller-export) oder kopiere die Fehlermeldung aus der In-App-Konsole und gib sie der KI zur Korrektur.
 
-9. Der Button **Exportieren** (grün, oben links im Designer-Tab) ist jetzt aktiv. Klicke darauf.
+### Alternative Methode (Manueller Export)
 
-10. Fertig! Du hast eine `.elitelvl` Datei im `levels`-Ordner erstellt, die du jetzt lösen oder verschicken kannst.
+Falls der Zauberstab-Export fehlschlägt oder du den Validierungs-Code manuell testen möchtest:
+
+1. Folge Schritten 1-5 der Schnellmethode.
+
+2. Klicke auf das **Stift-Symbol** (`✎`) beim Entwurf, um den Designer zu öffnen.
+
+3. Scrolle nach unten zur TextBox **"Musterlösung / Test-Code (Wird nicht exportiert)"** und drücke rechts auf das **Pfeil-Symbol**.
+
+4. Nun erscheint oben rechts ein großer grüner Button `▸ AUSFÜHREN`. Klicke diesen.
+
+5. Die Konsole sollte grün anzeigen: `✓ DESIGNER TEST BESTANDEN`
+   - Falls nicht (z.B. `KOMPILIERFEHLER: ...`), kopiere die Fehlermeldung und gib sie der KI zur Korrektur.
+
+6. Der Button **Exportieren** (grün, oben links im Designer-Tab) ist jetzt aktiv. Klicke darauf.
+
+7. Fertig! Du hast eine `.elitelvl` Datei im `levels`-Ordner erstellt, die du jetzt lösen oder verschicken kannst.
+
+## Häufige KI-Fehler beim ValidationCode
+
+KIs machen beim Schreiben des Validierungs-Codes oft dieselben Fehler. Hier sind die häufigsten:
+
+### 1. Fließkommazahlen im String-Vergleich
+
+**❌ Falsch:**
+```csharp
+if (!ergebnis.Contains("599.99"))
+{
+    feedback = "Preis ist falsch!";
+    return false;
+}
+```
+
+**Problem:** In Deutschland (und anderen Sprachen) werden Fließkommazahlen mit Komma statt Punkt dargestellt: `599,99` statt `599.99`. Der String-Vergleich schlägt fehl!
+
+**✅ Richtig:**
+```csharp
+// Option 1: Zahlen numerisch vergleichen
+double preis = (double)preisProperty.GetValue(inst);
+if (Math.Abs(preis - 599.99) > 0.01)
+{
+    feedback = "Preis ist falsch!";
+    return false;
+}
+
+// Option 2: Kultur-unabhängiger String-Vergleich
+string ergebnis = result.ToString();
+if (!ergebnis.Contains("599") || !(ergebnis.Contains(",99") || ergebnis.Contains(".99")))
+{
+    feedback = "Preis ist falsch!";
+    return false;
+}
+```
+
+### 2. Reflection-Fehler bei null-Checks
+
+**❌ Falsch:**
+```csharp
+MethodInfo methode = typ.GetMethod("Berechne");
+object result = methode.Invoke(inst, new object[] { 5 });
+```
+
+**Problem:** Wenn die Methode nicht existiert, ist `methode` null und `Invoke` wirft eine NullReferenceException.
+
+**✅ Richtig:**
+```csharp
+MethodInfo methode = typ.GetMethod("Berechne");
+if (methode == null)
+{
+    feedback = "Methode [Berechne] nicht gefunden!";
+    return false;
+}
+object result = methode.Invoke(inst, new object[] { 5 });
+```
+
+### 3. Fehlende Typprüfungen
+
+**❌ Falsch:**
+```csharp
+object result = methode.Invoke(inst, new object[] { 5 });
+int ergebnis = (int)result; // Crash wenn result ein double ist!
+```
+
+**✅ Richtig:**
+```csharp
+object result = methode.Invoke(inst, new object[] { 5 });
+if (result == null || !(result is int))
+{
+    feedback = $"Methode [Berechne] sollte int zurückgeben, nicht {result?.GetType().Name ?? "null"}!";
+    return false;
+}
+int ergebnis = (int)result;
+```
+
+**Tipp:** Wenn du Fehler im ValidationCode findest, kopiere die Fehlermeldung aus der Konsole und sage der KI:
+> Der ValidationCode hat folgenden Fehler: [Fehlermeldung]. Bitte korrigiere ihn.
