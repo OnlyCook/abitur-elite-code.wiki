@@ -128,7 +128,7 @@ Calculate a valid filename based on the "Name" field (e.g., "Mein Level.elitelvl
 {
   "Name": "Der einfache Rechner",
   "Author": "AI Designer",
-  "Description": "Task description using [Highlights] and **Bold**.\\n\\nImplement [MethodName].",
+  "Description": "Task description using [Highlights] and **Bold**.\n\nImplement [MethodName].",
   "Materials": "start-hint: Java vs C#\nJava: [String] -> C#: [string]\n:end-hint",
   "Prerequisites": [ "Integers", "Methods" ],
   "StarterCode": "public class Rechner\n{\n    // TODO\n}",
