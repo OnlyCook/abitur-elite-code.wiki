@@ -150,7 +150,8 @@ Calculate a valid filename based on the "Name" field (e.g., "Mein Level.elitelvl
        "PlantUmlSource": "@startuml\nclass Helper {}\n@enduml",
        "PlantUmlSvgContent": ""
     }
-  ]
+  ],
+  "QuickGenerate": true
 }
 
 ### INSTRUCTIONS FOR VALIDATION CODE (Roslyn)
@@ -173,7 +174,7 @@ Acknowledge this prompt by saying: "Abitur Elite Code Designer ready. Please tel
 
 4. Verschiebe die Datei in den `levels` Ordner der App.
 
-5. Öffne die App und gehe zu **"Eigene Levels"**.
+5. Öffne die App, klicke `LEVEL AUSWÄHLEN` (oben links) und gehe zu **"Eigene Levels"**.
 
 6. Dein Level-Entwurf sollte nun erscheinen. Klicke auf das **Zauberstab-Symbol** auf dem Level-Entwurf.
 
