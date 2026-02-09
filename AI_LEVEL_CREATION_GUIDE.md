@@ -196,7 +196,12 @@ Falls der Zauberstab-Export fehlschlägt oder du den Validierungs-Code manuell t
 
 KIs machen beim Schreiben des Validierungs-Codes oft dieselben Fehler. Hier sind die häufigsten:
 
-### 1. Fließkommazahlen im String-Vergleich
+### 1. JSON-Format
+Der häufigste Fehler ist das Nichteinhalten des JSON-Formats der `.elitelvldraft`-Dateien.
+Falls im "Eigene Levels"-Menu das von der KI erzeugte Level keinen Autor hat (`Unbekannt`), ist das JSON-Parsing fehlgeschlagen.
+Frage die KI einfach die Datei neu zu erzeugen und diesmal das JSON-Format explizit einzuhalten, da dies davor nicht eingehalten wurde.
+
+### 2. Fließkommazahlen im String-Vergleich
 
 **❌ Falsch:**
 ```csharp
@@ -228,7 +233,7 @@ if (!ergebnis.Contains("599") || !(ergebnis.Contains(",99") || ergebnis.Contains
 }
 ```
 
-### 2. Reflection-Fehler bei null-Checks
+### 3. Reflection-Fehler bei null-Checks
 
 **❌ Falsch:**
 ```csharp
@@ -249,7 +254,7 @@ if (methode == null)
 object result = methode.Invoke(inst, new object[] { 5 });
 ```
 
-### 3. Fehlende Typprüfungen
+### 4. Fehlende Typprüfungen
 
 **❌ Falsch:**
 ```csharp
