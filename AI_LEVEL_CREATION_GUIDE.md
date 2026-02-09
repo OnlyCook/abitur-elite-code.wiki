@@ -207,7 +207,7 @@ KIs machen beim Generieren und vorallem beim Erstellen der JSON oder beim Schrei
 ### 1. JSON-Format
 Der häufigste Fehler ist das Nichteinhalten des JSON-Formats der `.elitelvldraft`-Dateien.
 Falls im "Eigene Levels"-Menu das von der KI erzeugte Level keinen Autor hat (`Unbekannt`), ist das JSON-Parsing fehlgeschlagen.
-Frage die KI einfach die Datei neu zu erzeugen und diesmal das JSON-Format explizit einzuhalten, da dies davor nicht eingehalten wurde.
+Frage die KI einfach die Datei neu zu erzeugen und diesmal das JSON-Format explizit einzuhalten, da dies davor nicht getan wurde.
 
 ### 2. Fließkommazahlen im String-Vergleich
 
