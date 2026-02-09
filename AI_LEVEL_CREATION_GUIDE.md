@@ -174,13 +174,13 @@ Acknowledge this prompt by saying: "Abitur Elite Code Designer ready. Please tel
 
 4. Verschiebe die Datei in den `levels` Ordner der App.
 
-5. Öffne die App, klicke `LEVEL AUSWÄHLEN` (oben links) und gehe zu **"Eigene Levels"**.
+5. Öffne die App, klicke `LEVEL AUSWÄHLEN` (oben links) und gehe zu **"Eigene Levels"** (unten links).
 
-6. Dein Level-Entwurf sollte nun erscheinen. Klicke auf das **Zauberstab-Symbol** auf dem Level-Entwurf.
+6. Dein Level-Entwurf sollte nun erscheinen. Klicke auf das **Zauberstab-Symbol** des Level-Entwurfs.
 
 7. **Erfolg:** Das Level wurde automatisch als `.elitelvl` Datei exportiert und kann sofort geöffnet werden!
 
-8. **Bei Fehler:** Erscheint stattdessen ein **X-Symbol**, gab es Probleme beim Export. Nutze in diesem Fall die [Alternative Methode](#-alternative-methode-manueller-export) oder kopiere die Fehlermeldung aus der In-App-Konsole und gib sie der KI zur Korrektur.
+8. **Bei Fehler:** Erscheint stattdessen ein `!`, gab es Probleme beim Export. Nutze in diesem Fall die [Alternative Methode](#alternative-methode-manueller-export) oder kopiere die Fehlermeldung aus der In-App-Konsole und gib sie der KI zur Korrektur.
 
 ### Alternative Methode (Manueller Export)
 
