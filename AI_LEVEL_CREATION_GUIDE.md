@@ -84,7 +84,7 @@ Du kannst den Text einer alten Abiturprüfung (2023, 2024, 2025) kopieren.
 
 1. Kopiere den **Mega-Prompt** (siehe unten).
 
-2. Füge ihn in die KI ein.
+2. Füge ihn in die KI ein (Claude und Gemini sind hierfür empfohlen).
 
 3. Kopiere den Aufgabentext und sage: *"Erstelle ein Level basierend auf dieser Aufgabe: [Text einfügen]"*.
 
