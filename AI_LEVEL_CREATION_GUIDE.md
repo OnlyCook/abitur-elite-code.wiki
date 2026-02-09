@@ -122,7 +122,7 @@ Language: German (unless specified otherwise).
 5. **App Formatting Syntax:**
    - **Bold:** `**text**`
    - **Highlight (Blue):** `[text]` (Use for class names/methods in descriptions)
-   - **Code Blocks:** `{| code |}` (Use for inline code snippets)
+   - **Code Blocks:** `{| code |}` (Use for code snippets)
    - **Hints (Materials ONLY):**
      start-hint: Title
      Content
