@@ -4,6 +4,14 @@ Dieser Guide erklärt dir, wie du künstliche Intelligenz (wie ChatGPT, Claude, 
 
 Der Guide basiert auf den Strukturen des Landesabiturs Hessen (Praktische Informatik) und den technischen Anforderungen der App.
 
+## Inhaltsverzeichnis
+
+1. [Generische Levels erstellen](#teil-1-generische-levels-erstellen-grundlagen-%C3%BCben)
+2. [Abitur-konforme Levels erstellen](#teil-2-abitur-konforme-levels-erstellen)
+3. [Der "Mega-Prompt"](#teil-3-der-mega-prompt)
+4. [Wie importiere ich das Level?](#wie-importiere-ich-das-level)
+5. [Häufige KI-Fehler](#h%C3%A4ufige-ki-fehler)
+
 ## ⚠️ Wichtiger Haftungsausschluss
 
 **Bitte beachte:**
@@ -192,9 +200,9 @@ Falls der Zauberstab-Export fehlschlägt oder du den Validierungs-Code manuell t
 
 7. Fertig! Du hast eine `.elitelvl` Datei im `levels`-Ordner erstellt, die du jetzt lösen oder verschicken kannst.
 
-## Häufige KI-Fehler beim ValidationCode
+## Häufige KI-Fehler
 
-KIs machen beim Schreiben des Validierungs-Codes oft dieselben Fehler. Hier sind die häufigsten:
+KIs machen beim Generieren und vorallem beim Erstellen der JSON oder beim Schreiben des Validierungs-Codes oft dieselben Fehler. Hier sind die häufigsten:
 
 ### 1. JSON-Format
 Der häufigste Fehler ist das Nichteinhalten des JSON-Formats der `.elitelvldraft`-Dateien.
