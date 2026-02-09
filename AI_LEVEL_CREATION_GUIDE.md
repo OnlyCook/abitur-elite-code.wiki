@@ -23,7 +23,7 @@ Wenn du ein bestimmtes Thema (z. B. Arrays, Schleifen oder Listen) üben möchte
 
 1. Kopiere den **Mega-Prompt** (siehe [Teil 3](#teil-3-der-mega-prompt)).
 
-2. Füge ihn in die KI deiner Wahl ein.
+2. Füge ihn in die KI deiner Wahl ein (Claude und Gemini sind hierfür empfohlen).
 
 3. Schreibe der KI anschließend einfach, was du üben möchtest.
 
