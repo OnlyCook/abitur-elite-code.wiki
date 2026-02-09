@@ -85,7 +85,7 @@ Jedes Level benötigt in der Regel ein Klassendiagramm. Abitur Elite Code nutzt 
 
 - Der Designer fügt automatisch ein Theme hinzu (`skinparam backgroundcolor transparent` etc.). Du musst dich nicht um das Styling kümmern.
 - Du kannst mehrere Reiter für Diagramme anlegen (z.B. Hauptdiagramm und Hilfsdiagramme für Materialien).
-- Klicke auf den "Vorschau generieren"-Button (das Bild-Icon), um das Diagramm zu aktualisieren.
+- Klicke auf den "Vorschau generieren"-Button (das Zauberstab-Icon), um das Diagramm zu aktualisieren.
 
 **Dokumentation zu PlantUML:**  
 [Offizielle PlantUML Referenz](https://plantuml.com/de/guide)  
