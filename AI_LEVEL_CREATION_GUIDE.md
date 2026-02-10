@@ -142,8 +142,10 @@ Calculate a valid filename based on the "Name" field (e.g., "Mein Level.elitelvl
   "StarterCode": "public class Rechner\n{\n    // TODO\n}",
   "ValidationCode": "private static bool ValidateLevel(Assembly assembly, out string feedback)\n{\n    // Use Reflection: assembly.GetType(), Activator.CreateInstance(), MethodInfo.Invoke()\n    // Return true if correct, throw Exception if false.\n}",
   "TestCode": "public class Rechner { ... full solution ... }",
-  "PlantUmlSource": "@startuml\nclass Rechner {\n  + addiere(a : int, b : int) : int\n}\n@enduml",
-  "PlantUmlSvgContent": "",
+  "PlantUmlSources": [
+    "@startuml\r\nclass Rechner {\r\n  \u002B addiere(a : int, b : int) : int\r\n}\r\n@enduml"
+  ],
+  "PlantUmlSvgContents": [],
   "MaterialDiagrams": [
     {
        "Name": "Hilfsdiagramm",
