@@ -114,10 +114,10 @@ Language: German (unless specified otherwise).
    - Use `private static int autowert = 0;` logic for ID generation where appropriate.
    
 4. **PlantUML Rules:**
-   - If a newline is needed in PlantUML text, use EXACTLY: `\n/` (not just `\n`).
+   - If a newline character is needed in PlantUML text, use EXACTLY: `\n/` (not just `\n`).
    - **Associations:** Attributes for associations go on the side of the *referenced* class.
    - **Multiplicities:** Use `*` for lists, `1` for single. Use `X` on the arrow if there is NO reference.
-   - Do NOT mark `void` return types in methods (Abitur style), EXCEPT in material diagrams.
+   - Do NOT mark `void` return types in methods (Abitur style).
 
 5. **App Formatting Syntax:**
    - **Bold:** `**text**`
