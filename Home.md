@@ -6,12 +6,25 @@ Abitur Elite Code Wiki
 Dokumentation, Guides & Hilfestellungen
 </p> 
 
-## C# Musterlösungen
+## C# (OOP)
+
+### C# Musterlösungen
 - WIP
 
-## SQL Musterlösungen
-- WIP
-
-## Eigene Levels Erstellen
+### Eigene C# Levels Erstellen
 - [C# Level Designer Dokumentation](LEVEL_DESIGNER_GUIDE)
 - [C# Level Erstellung mit KI](AI_LEVEL_CREATION_GUIDE)
+
+### OOP-Teile vorheriger Abiturprüfungen
+- WIP
+
+## SQL (Datenbanken)
+
+### SQL Musterlösungen
+- WIP
+
+### Eigene SQL Levels Erstellen
+- WIP
+
+### Datenbank-Teile vorheriger Abiturprüfungen
+- WIP
