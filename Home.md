@@ -6,7 +6,9 @@ Abitur Elite Code Wiki
 Dokumentation, Guides & Hilfestellungen
 </p> 
 
-## C# (OOP)
+<h2 align="center">
+C# (OOP)
+</h2>
 
 ### C# Musterlösungen
 - WIP
@@ -18,7 +20,9 @@ Dokumentation, Guides & Hilfestellungen
 ### OOP-Teile vorheriger Abiturprüfungen
 - WIP
 
-## SQL (Datenbanken)
+<h2 align="center">
+SQL (Datenbanken)
+</h2>
 
 ### SQL Musterlösungen
 - WIP
