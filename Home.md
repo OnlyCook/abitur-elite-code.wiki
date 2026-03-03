@@ -6,8 +6,8 @@ Abitur Elite Code Wiki
 Dokumentation, Guides & Hilfestellungen
 </p> 
 
-- [Java Themenanalyse](https://onlycook.github.io/abitur-elite-code/pi-abi-csharp-statistik.html) (Statistiken der Abiturprüfungen)
-- [SQL Themenanalyse](https://onlycook.github.io/abitur-elite-code/pi-abi-sql-statistik.html) (Statistiken der Abiturprüfungen)
+- [Java Themenanalyse](https://onlycook.github.io/abitur-elite-code/pi-abi-csharp-statistik.html) (Statistiken zu den Abiturprüfungen)
+- [SQL Themenanalyse](https://onlycook.github.io/abitur-elite-code/pi-abi-sql-statistik.html) (Statistiken zu den Abiturprüfungen)
 - [ER-Überführung](https://onlycook.github.io/abitur-elite-code/pi-abi-sql-er-zu-relational-regelwerk.html) (Regelwerk zur Überführung ins relationale Modell nach 3NF)
 
 <h2 align="center">
