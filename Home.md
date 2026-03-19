@@ -18,8 +18,8 @@ C# (OOP)
 - [C# Level Musterlösungen](CS_LEVEL_SOLUTIONS)
 
 ### Eigene C# Levels Erstellen
-- [C# Level Designer Dokumentation](LEVEL_DESIGNER_GUIDE)
-- [C# Level Erstellung mit KI](AI_LEVEL_CREATION_GUIDE)
+- [C# Level Designer Dokumentation](CS_LEVEL_DESIGNER_GUIDE)
+- [C# Level Erstellung mit KI](CS_AI_LEVEL_CREATION_GUIDE)
 
 ### OOP-Teile vorheriger Abiturprüfungen
 - WIP
