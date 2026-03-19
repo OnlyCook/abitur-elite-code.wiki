@@ -29,7 +29,7 @@ SQL (Datenbanken)
 </h2>
 
 ### SQL Musterlösungen
-- WIP
+- [SQL Level Musterlösungen](SQL_LEVEL_SOLUTIONS)
 
 ### Eigene SQL Levels Erstellen
 - WIP
