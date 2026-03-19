@@ -15,7 +15,7 @@ C# (OOP)
 </h2>
 
 ### C# Musterlösungen
-- [C# Level Musterlösungen](CS_LEVELS_SOLUTION)
+- [C# Level Musterlösungen](CS_LEVEL_SOLUTIONS)
 
 ### Eigene C# Levels Erstellen
 - [C# Level Designer Dokumentation](LEVEL_DESIGNER_GUIDE)
