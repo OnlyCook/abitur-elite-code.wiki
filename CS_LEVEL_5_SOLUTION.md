@@ -9,7 +9,7 @@ public class Gehege
 
     public Gehege()
     {
-        bewohner = new List();
+        this.bewohner = new List();
     }
 
     public Tier ErmittleAeltestes()
