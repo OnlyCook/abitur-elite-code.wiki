@@ -32,7 +32,8 @@ SQL (Datenbanken)
 - [SQL Level Musterlösungen](SQL_LEVEL_SOLUTIONS)
 
 ### Eigene SQL Levels Erstellen
-- WIP
+- [SQL Level Designer Dokumentation](SQL_LEVEL_DESIGNER_GUIDE)
+- [SQL Level Erstellung mit KI](SQL_AI_LEVEL_CREATION_GUIDE)
 
 ### Datenbank-Teile vorheriger Abiturprüfungen
 - WIP
