@@ -7,7 +7,7 @@ public class Lager
 {
     private List<Paket> pakete;
  
-    public void Sortiere()
+    public void SortiereNachGewicht()
     {
         for (int i = 0; i < pakete.Count - 1; i++)
         {
