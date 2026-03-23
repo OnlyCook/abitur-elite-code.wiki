@@ -9,7 +9,7 @@ public class Lager
  
     public Lager()
     {
-        pakete = new List<Paket>();
+        this.pakete = new List<Paket>();
     }
  
     public void Hinzufuegen(Paket p)
