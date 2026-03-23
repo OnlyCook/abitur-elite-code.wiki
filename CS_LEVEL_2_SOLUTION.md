@@ -43,7 +43,7 @@ public int GetAlter()
 }
 ```
  
-Die Namenskonvention im Abitur (Hessen) ist `getAttribut()` in Java – in C# wird derselbe Name verwendet, aber mit **großem Anfangsbuchstaben**: `GetAlter()`.
+Die Namenskonvention im Abitur (Hessen) ist `getAttribut()` in Java – in C# wird derselbe Name verwendet, aber mit **großem Anfangsbuchstaben**: `GetAlter()`. Beide Varianten können jedoch in der App sowie in den Abitur-Klausuren verwendet werden.
  
 Der Rückgabetyp (`int`) muss mit dem Typ des Attributs übereinstimmen. Das Schlüsselwort `return` gibt den Wert zurück und beendet die Methode sofort.
  
