@@ -9,7 +9,7 @@ public class LogistikZentrum
  
     public LogistikZentrum()
     {
-        allePakete = new List<Paket>();
+        this.allePakete = new List<Paket>();
     }
  
     public List<Paket> GetTop3Schwere(string ort)
