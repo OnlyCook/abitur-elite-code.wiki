@@ -108,9 +108,9 @@ Tauscht man z.B. Schritt 2 und 3, nimmt man drei beliebige Pakete und sortiert d
  
 > **Hinweis für Fortgeschrittene:** Dasselbe lässt sich in einer einzigen Zeile mit LINQ ausdrücken:
 > ```csharp
-> return allePakete.Where(p => p.GetZielort() == ort)
->                  .OrderByDescending(p => p.GetGewicht())
->                  .Take(3)
+> return allePakete.Where(p => p.GetZielort() == ort) 		// Filtern
+>                  .OrderByDescending(p => p.GetGewicht()) 	// Absteigend sortieren
+>                  .Take(3) 									// Die ersten 3 nehmen
 >                  .ToList();
 > ```
 > Im Abitur ist diese Schreibweise in der Regel **nicht** erwartet – dort soll der Algorithmus explizit nachvollziehbar sein.
