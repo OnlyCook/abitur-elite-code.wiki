@@ -100,23 +100,54 @@ Damit sich die Levels anfühlen wie echte Abiturprüfungen, müssen folgende Reg
 ---
 
 ## Schritt-für-Schritt: Dein erstes SQL-Level
-
-Wir erstellen ein einfaches Level: **"Die Buch-Suche"**.
-
-### Schritt 1: Metadaten & Setup
-- **Name:** Die Buch-Suche
-- **Modus:** SELECT Abfrage (Standard)
-- **Setup Script:** Kopiere folgenden Code:
+ 
+In diesem Leitfaden erstellen wir ein einfaches Level, in dem der Spieler Bücher aus einer Bibliothek nach ihrem Preis filtern muss.
+ 
+### Schritt 1: Metadaten festlegen
+ 
+Fülle zuerst die grundlegenden Informationen im rechten Panel aus:
+ 
+- **Name:** `Die Buch-Suche`
+- **Autor:** Dein Name oder Pseudonym.
+ 
+### Schritt 2: Aufgabe & Materialien formulieren
+ 
+Schreibe im Feld **Aufgabe** genau, was verlangt wird.
+ 
+- *Beispiel:* `Ermittle den [titel] und den [preis] aller Bücher, die weniger als 9.00 Euro kosten.`
+- Verwende im Feld **Materialien** Markdown-Formatierung für Tipps. Nutze den speziellen Hint-Block für Hilfestellungen:
+ 
+```
+start-hint: Filterung
+Mit der WHERE-Klausel kannst du Ergebnisse einschränken.
+Beispiel: WHERE spalte < 10
+:end-hint
+```
+ 
+### Schritt 3: Das Setup-Script (Die Datenbank-Basis)
+ 
+Wechsle zum Editor **Setup Script** (über den Pfeil-Button im Designer-Tab). Hier definierst du die Tabellen und Daten, die für das Level existieren sollen. Dieser Code ist für den Spieler unsichtbar.
+ 
 ```sql
-CREATE TABLE Buch (bid INTEGER PRIMARY KEY, titel TEXT, autor TEXT, preis REAL);
+CREATE TABLE Buch (
+    bid INTEGER PRIMARY KEY,
+    titel VARCHAR(255),
+    autor VARCHAR(255),
+    preis DOUBLE
+);
+ 
 INSERT INTO Buch VALUES (1, 'Faust', 'Goethe', 9.99);
 INSERT INTO Buch VALUES (2, 'Die Verwandlung', 'Kafka', 5.50);
 INSERT INTO Buch VALUES (3, 'Der Prozess', 'Kafka', 8.90);
 ```
-
-### Schritt 2: Aufgabe & ER-Diagramm
-- **Aufgabe:** `Ermittle den [titel] und den [preis] aller Bücher, die weniger als 9.00 Euro kosten.`
-- **PlantUML (UML/Diagramme):**
+ 
+### Schritt 4: Das Relationale Modell (Die Sicht des Spielers)
+ 
+Damit der Spieler weiß, welche Tabellen er abfragen kann, musst du das Schema im Tab **Relationales Modell** definieren:
+ 
+1. Klicke auf `+ Tabelle` und nenne sie `Buch`.
+2. Füge die Spalten `bid` (als PK markieren), `titel`, `autor` und `preis` hinzu.
+3. *Optional:* Erstelle im Feld **PlantUML** ein ER-Diagramm in Chen-Notation, das dem Spieler visuell hilft.
 ```plantuml
 @startchen
 entity Buch {
@@ -127,20 +158,32 @@ entity Buch {
 }
 @endchen
 ```
-
-### Schritt 3: Relationales Modell
-- Im "Aufgabe"-Tab: klicke auf das Schloss-Icon, um das Modell zu sperren (Read-Only für den Spieler, dies macht es editierbar).
-- Klicke auf `+ Tabelle`.
-- **Name:** `Buch`
-- **Spalten:** `bid` (markiere es als PK), `titel`, `autor`, `preis`.
-
-### Schritt 4: Musterlösung
-Trage folgenden Code in den Editor **Musterlösung** ein:
+ 
+### Schritt 5: Validierungs-Modus & Musterlösung
+ 
+Wähle `SELECT Abfrage (Standard)` als Validierungs-Modus.
+ 
+Trage nun im Editor **Musterlösung** den korrekten SQL-Code ein:
+ 
 ```sql
 SELECT titel, preis FROM Buch WHERE preis < 9.00;
 ```
+ 
+### Schritt 6: Die Erwartete Tabelle
+ 
+Überführe folgende ASCII-Tabelle (die App nutzt Einfüge-Buffer am Ende *LEER*, diese zählen nicht zur Tabelle):
+```ascii
+┌─────────────────┬────────┐
+│      titel      │ preis  │
+│   VARCHAR(255)  │ DOUBLE │
+├─────────────────┼────────┤
+│ Die Verwandlung │ 5.5    │
+│ Der Prozess     │ 8.9    │
+└─────────────────┴────────┘
+```
+ 
+### Schritt 7: Testen & Exportieren
 
-### Schritt 5: Testen & Exportieren
 1. Gehe sicher, dass du das Textfeld "Musterlösung" editierst (klicke dafür auf den Pfeil rechts neben dem Titel "Musterlösung").
 2. Klicke oben rechts auf den großen grünen Button **`▶ AUSFÜHREN`**.
 3. Im Output-Fenster sollte nun grün erscheinen: `✓ DESIGNER TEST BESTANDEN!`.
