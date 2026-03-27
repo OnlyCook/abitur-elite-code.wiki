@@ -143,7 +143,7 @@ Das `\n` am Ende erzeugt einen Zeilenumbruch, sodass jede Warnung in einer eigen
 ```csharp
 bericht += $"Warnung an Eltern von {s.GetName()}";
 bericht += $" (Klasse {k.GetBezeichnung()}):";		// Achte auf Leerzeichen
-bericht += $" Note {s.GetNote()} ist kritisch!\n";
+bericht += $" Note {s.GetNote()} ist kritisch!\n";	// Stets eine Zeile (nicht 3), '\n' fängt explizit die Nächste an
 ```
  
 Mit `+=` wird jeder Teil einzelnd an das Ende von `bericht` angehängt. Am Ende gibt die Methode den vollständig zusammengebauten String zurück. Gibt es keine gefährdeten Schüler, bleibt `bericht` leer (`string bericht = "";`) – das ist das korrekte Verhalten, kein Sonderfall, den man extra abfangen müsste.
