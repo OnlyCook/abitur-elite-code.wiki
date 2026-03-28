@@ -145,7 +145,7 @@ INSERT INTO Buch VALUES (3, 'Der Prozess', 'Kafka', 8.90);
  
 Damit der Spieler unkompliziert weiß, welche Tabellen er abfragen kann oder du kein ER-Diagramm geben willst, kannst du das Schema im Tab "Aufgabe" unter **Relationales Modell** definieren:
  
-1. Klicken auf das **Schloss**-Symbol, um das relationale Modell für Spieler zu sperren.
+1. Klicke auf das **Schloss**-Symbol, um das relationale Modell für Spieler zu sperren und deshalb editierbar zu machen.
 2. Klicke auf `+ Tabelle` und nenne sie `Buch`.
 3. Füge die Spalten `bid` (als PK markieren), `titel`, `autor` und `preis` hinzu.
 4. *Optional:* Erstelle im Feld **PlantUML** ein ER-Diagramm in Chen-Notation, das dem Spieler visuell hilft.
