@@ -115,7 +115,7 @@ Fülle zuerst die grundlegenden Informationen im rechten Panel aus:
 Schreibe im Feld **Aufgabe** genau, was verlangt wird.
  
 - *Beispiel:* `Ermittle den [titel] und den [preis] aller Bücher, die weniger als 9.00 Euro kosten.`
-- Verwende im Feld **Materialien** Markdown-Formatierung für Tipps. Nutze den speziellen Hint-Block für Hilfestellungen:
+- Verwende im Feld **Materialien** Formatierung für Tipps. Nutze den speziellen Hint-Block für Hilfestellungen:
  
 ```
 start-hint: Filterung
