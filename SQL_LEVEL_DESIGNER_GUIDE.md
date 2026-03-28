@@ -172,7 +172,7 @@ SELECT titel, preis FROM Buch WHERE preis < 9.00;
  
 ### Schritt 6: Die Erwartete Tabelle
  
-Überführe folgende ASCII-Tabelle (die App nutzt Einfüge-Buffer "*LEER*" am Ende, diese zählen nicht zur Tabelle):
+Überführe folgende ASCII-Tabelle (die App nutzt Einfüge-Buffer "*LEER* " am Ende, diese zählen nicht zur Tabelle):
 ```ascii
 ┌─────────────────┬────────┐
 │      titel      │ preis  │
