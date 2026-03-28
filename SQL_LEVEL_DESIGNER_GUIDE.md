@@ -143,7 +143,7 @@ INSERT INTO Buch VALUES (3, 'Der Prozess', 'Kafka', 8.90);
  
 ### Schritt 4: Das Relationale Modell (Die Sicht des Spielers)
  
-Damit der Spieler weiß, welche Tabellen er abfragen kann, musst du das Schema im Tab **Relationales Modell** definieren:
+Damit der Spieler unkompliziert weiß, welche Tabellen er abfragen kann oder du kein ER-Diagramm geben willst, kannst du das Schema im Tab **Relationales Modell** definieren:
  
 1. Klicke auf `+ Tabelle` und nenne sie `Buch`.
 2. Füge die Spalten `bid` (als PK markieren), `titel`, `autor` und `preis` hinzu.
