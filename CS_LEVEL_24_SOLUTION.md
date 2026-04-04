@@ -21,11 +21,6 @@ public class Flug
         this.maxPassagiere = max;
         this.basisPreis = preis;
     }
- 
-    public DateTime GetStartDatum()
-    {
-        return startDatum;
-    }
 }
  
 public class Passagier
@@ -44,11 +39,6 @@ public class Passagier
         this.ticketNummer = ticketNummer;
         this.flug = f;
         this.gepaeck = new List<Gepaeckstueck>();
-    }
- 
-    public int GetPassagierID()
-    {
-        return passagierID;
     }
 }
  
@@ -122,15 +112,10 @@ public class Flug
         this.maxPassagiere = max;
         this.basisPreis = preis;
     }
- 
-    public DateTime GetStartDatum()
-    {
-        return startDatum;
-    }
 }
 ```
  
-Hier gibt es nichts Überraschendes: alle sechs Felder werden im Konstruktor zugewiesen. Einziger Getter ist `GetStartDatum()` – der wird in den späteren Leveln noch wichtig, wenn Datumsberechnungen ins Spiel kommen.
+Hier gibt es nichts Überraschendes: alle sechs Felder werden im Konstruktor zugewiesen.
  
 ---
  
