@@ -1,4 +1,18 @@
 # Level 4 – Musterlösung: Gehege-Verwaltung mit List
+ 
+<p align="center">
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_3_SOLUTION">
+    <img src="https://img.shields.io/badge/Zurück%20←-Level%203-2ea44f" />
+  </a>
+  
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_SOLUTIONS">
+    <img src="https://img.shields.io/badge/⌂%20Übersicht-Alle%20Level-blue" />
+  </a>
+  
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_5_SOLUTION">
+    <img src="https://img.shields.io/badge/Weiter%20→-Level%205-2ea44f" />
+  </a>
+</p>
 
 ## Lösung
 
