@@ -1,4 +1,4 @@
-# Level 26 – Musterlösung: Die Generalprobe
+# Level 26 – Musterlösung: Das Abrechnungssystem (Teil 3)
  
 ## Lösung
  
