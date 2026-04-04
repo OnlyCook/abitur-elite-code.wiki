@@ -1,5 +1,17 @@
 # Level 1 – Musterlösung: Klasse Tier Implementieren
  
+<p align="center">
+  <img src="https://img.shields.io/badge/←%20Zurück-Kein%20Level-lightgrey" />
+  
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_SOLUTIONS">
+    <img src="https://img.shields.io/badge/⌂%20Übersicht-Alle%20Level-blue" />
+  </a>
+  
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_2_SOLUTION">
+    <img src="https://img.shields.io/badge/Weiter%20→-Level%202-2ea44f" />
+  </a>
+</p>
+
 ## Lösung
  
 ```csharp
