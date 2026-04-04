@@ -1,5 +1,19 @@
 # Level 10 – Musterlösung: Die Express-Lieferung
  
+<p align="center">
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_9_SOLUTION">
+    <img src="https://img.shields.io/badge/Zurück%20←-Level%209-2ea44f" />
+  </a>
+  
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_SOLUTIONS">
+    <img src="https://img.shields.io/badge/⌂%20Übersicht-Alle%20Level-blue" />
+  </a>
+  
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_11_SOLUTION">
+    <img src="https://img.shields.io/badge/Weiter%20→-Level%2011-2ea44f" />
+  </a>
+</p>
+
 ## Lösung
  
 ```csharp
