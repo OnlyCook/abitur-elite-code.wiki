@@ -1,4 +1,4 @@
-# Level 24 – Musterlösung: Der Flughafen
+# Level 24 – Musterlösung: Flughafen-Infrastruktur (Teil 1)
  
 ## Lösung
  
