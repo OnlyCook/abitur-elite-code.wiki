@@ -1,5 +1,19 @@
 # Level 17 – Musterlösung: RFID-Scanner (Serielle Schnittstelle)
- 
+
+<p align="center">
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_16_SOLUTION">
+    <img src="https://img.shields.io/badge/Zurück%20←-Level%2016-2ea44f" />
+  </a>
+  
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_SOLUTIONS">
+    <img src="https://img.shields.io/badge/⌂%20Übersicht-Alle%20Level-blue" />
+  </a>
+  
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_18_SOLUTION">
+    <img src="https://img.shields.io/badge/Weiter%20→-Level%2018-2ea44f" />
+  </a>
+</p>
+
 ## Lösung
  
 ```csharp
