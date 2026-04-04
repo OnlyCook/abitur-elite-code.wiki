@@ -1,5 +1,17 @@
 # Level 26 – Musterlösung: Das Abrechnungssystem (Teil 3)
- 
+
+<p align="center">
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_25_SOLUTION">
+    <img src="https://img.shields.io/badge/Zurück%20←-Level%2025-2ea44f" />
+  </a>
+  
+  <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_SOLUTIONS">
+    <img src="https://img.shields.io/badge/⌂%20Übersicht-Alle%20Level-blue" />
+  </a>
+  
+  <img src="https://img.shields.io/badge/Weiter%20→-Kein%20Level-lightgrey" />
+</p>
+
 ## Lösung
  
 ```csharp
