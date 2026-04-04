@@ -1,4 +1,4 @@
-# Level 25 – Musterlösung: Der Barcode-Scanner
+# Level 25 – Musterlösung: Gepäckaufgabe & Hardware (Teil 2)
  
 ## Lösung
  
