@@ -1,3 +1,5 @@
+⚠ **Hinweis zur Qualität:** Die Erklärungen zu den Lösungen wurden von KI erstellt (ausgeschlossen sind die Lösungen selbst). Trotz sorgfältiger Prüfung können einzelne Einträge fehlerhaft, unvollständig oder halluziniert sein.
+
 Eine Liste aller Lösungen zu den C#-Levels.
 
 ## Sektion 1: OOP Grundlagen
