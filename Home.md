@@ -6,6 +6,25 @@ Abitur Elite Code Wiki
 Dokumentation, Guides & Hilfestellungen
 </p> 
 
+- **Q: Wie installiere ich die App?**  
+- A: [Hierdurch](https://github.com/OnlyCook/abitur-elite-code?tab=readme-ov-file#------abitur-elite-code), falls das nicht funktioniert [hier](https://github.com/OnlyCook/abitur-elite-code/releases/latest) die Alternative. Weiteres wird in der [README](https://github.com/OnlyCook/abitur-elite-code?tab=readme-ov-file#installation--start) erklärt.  
+<br></br>
+- **Q: Wie aktualisiere ich die App?**  
+- A: Das wird in der [README](https://github.com/OnlyCook/abitur-elite-code?tab=readme-ov-file#update-anleitung) ausführlich erklärt.  
+<br></br>
+- **Q: Wo finde ich die Lösungen zu den jeweiligen Levels?**  
+- A: [Hier](https://github.com/OnlyCook/abitur-elite-code/blob/main/py/LEVEL_CODES.md) findest du alles auf einen Blick. Genauer: [C#](https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_SOLUTIONS) und [SQL](https://github.com/OnlyCook/abitur-elite-code/wiki/SQL_LEVEL_SOLUTIONS).  
+<br></br>
+- **Q: Welche Einstellungen werden empfohlen?**  
+- A:  
+  1. Unter `Editor` → ✓ "Syntax-Hervorhebung" und ✓ "Autovervollständiung" (beides für C# und SQL). _Das wird (zumindest anfangs) Zeit und Stress sparen._  
+  2. Unter `Daten` → ✓ "Portable Mode" wenn auf einem Schulcomputer, ansonsten ✗. _Auf Schul-PCs kannst du dann deine Speicherstände nicht übertragen._  
+  3. Unter `Updates` → ✓ "Beim Start automatisch nach Updates suchen". _Zieht unter 5kB Datenvolumen und entlastet dich_.  
+
+<h2 align="center">
+Abiturhilfe
+</h2>
+
 ### OOP-Abiturhilfe
 - [Java Themenanalyse](https://onlycook.github.io/abitur-elite-code/pi-abi-oop-statistik.html) (Statistiken zu den Abiturprüfungen)  
 - [OOP Ausarbeitungsaufgaben](https://onlycook.github.io/abitur-elite-code/pi-abi-oop-elaboration.html) (Analyse der Textaufgaben zum Programmierteil)  
