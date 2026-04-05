@@ -18,7 +18,7 @@ Dokumentation, Guides & Hilfestellungen
 - **Q: Welche Einstellungen werden empfohlen?**  
 - A:  
   1. Unter `Editor` → ✓ "Syntax-Hervorhebung" und ✓ "Autovervollständiung" (beides für C# und SQL). _Das wird (zumindest anfangs) Zeit und Stress sparen._  
-  2. Unter `Daten` → ✓ "Portable Mode" wenn auf einem Schulcomputer, ansonsten ✗. _Auf Schul-PCs kannst du dann deine Speicherstände nicht übertragen._  
+  2. Unter `Daten` → ✓ "Portable Mode" wenn auf einem Schulcomputer, ansonsten ✗. _Auf Schul-PCs kannst du dann deineb Speicherstand nicht übertragen. Auf Linux/macOS deaktiviert lassen, damit das Aktualisieren leichter fällt._  
   3. Unter `Updates` → ✓ "Beim Start automatisch nach Updates suchen". _Zieht unter 5kB Datenvolumen und entlastet dich_.  
   4. Unter `Sonstiges` → ✓ "SQL Anti-Spoiler Modus". _Der Titel kann anfangs ein wenig zu viel verraten._
 
