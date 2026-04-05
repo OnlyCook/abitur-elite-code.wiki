@@ -1,4 +1,4 @@
-⚠ **Hinweis zur Qualität:** Die Erklärungen zu den Lösungen wurden von KI erstellt (ausgeschlossen sind die Lösungen selbst). Trotz sorgfältiger Prüfung können einzelne Einträge fehlerhaft, unvollständig oder halluziniert sein.
+⚠ **Hinweis zur Qualität:** Die Erklärungen zu den Lösungen wurden von KI erstellt (ausgeschlossen sind die Lösungen selbst). Trotz sorgfältiger Prüfung können einzelne Einträge fehlerhaft, unvollständig oder halluziniert sein (obwohl ich "Mache keine Fehler." aufgefordert habe).
 
 Eine Liste aller Lösungen zu den C#-Levels.
 
