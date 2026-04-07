@@ -3,6 +3,8 @@
 > Alle prüfungsrelevanten Themen der OOP-Ausarbeitungsaufgaben, kompakt und lernfertig aufbereitet.  
 > Fokus: Was das Abitur wirklich abfragt, mit Standardformulierungen und Schlüsselbegriffen.
 
+⚠ **Hinweis zur Qualität:** Dieser Lernzettel wurde von KI erstellt. Trotz sorgfältiger Prüfung können einzelne Einträge fehlerhaft, unvollständig oder falsch sein.
+
 ---
 
 ## Inhaltsverzeichnis
