@@ -304,7 +304,7 @@ Die betroffene Methode mit `synchronized` kennzeichnen. Dadurch kann die Methode
 
 ```java
 public synchronized void ueberweisen(double betrag) {
-// Kritischer Abschnitt — nur ein Thread gleichzeitig
+    // Kritischer Abschnitt — nur ein Thread gleichzeitig
 }
 ```
 
