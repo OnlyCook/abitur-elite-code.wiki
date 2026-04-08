@@ -29,11 +29,11 @@ Abiturhilfe
 ### OOP-Abiturhilfe
 - [Java Themenanalyse](https://onlycook.github.io/abitur-elite-code/pi-abi-oop-statistik.html) (Statistiken zu den Abiturprüfungen)  
 - [OOP Ausarbeitungsaufgaben](https://onlycook.github.io/abitur-elite-code/pi-abi-oop-elaboration.html) (Analyse der Textaufgaben zum Programmierteil) 
-- [OOP Lernzettel](OOP_STUDY_NOTES) (Lernzettel zu den OOP Ausarbeitungsaufgaben)  
+- [OOP Lernzettel 2026](OOP_STUDY_NOTES) (Lernzettel zu den OOP Ausarbeitungsaufgaben)  
 ### SQL-Abiturhilfe
 - [SQL Themenanalyse](https://onlycook.github.io/abitur-elite-code/pi-abi-sql-statistik.html) (Statistiken zu den Abiturprüfungen)  
 - [SQL Ausarbeitungsaufgaben](https://onlycook.github.io/abitur-elite-code/pi-abi-sql-elaboration.html) (Analyse der Textaufgaben zum Datenbankteil)  
-- [SQL Lernzettel](SQL_STUDY_NOTES) (Lernzettel zu den SQL Ausarbeitungsaufgaben)  
+- [SQL Lernzettel 2026](SQL_STUDY_NOTES) (Lernzettel zu den SQL Ausarbeitungsaufgaben)  
 - [ER-Überführung](https://onlycook.github.io/abitur-elite-code/pi-abi-sql-er-to-relational-ruleset.html) (Regelwerk zur Überführung ins relationale Modell nach 3NF)  
 
 <h2 align="center">
