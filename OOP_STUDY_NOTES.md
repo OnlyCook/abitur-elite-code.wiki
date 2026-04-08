@@ -175,7 +175,7 @@ Beide beschreiben eine **Ganzes-Teile-Beziehung** — ein größeres Ganzes best
 - Wird das Ganze gelöscht, überleben die Teile
 - Beispiel: Eine Abteilung besteht aus Mitarbeitern — wird die Abteilung aufgelöst, existieren die Mitarbeiter weiterhin
 
-**Komposition (ausgefüllte/gefüllte Raute):**
+**Komposition (ausgefüllte Raute):**
 - Starke Abhängigkeit — *Strong Ownership*
 - Die Teile **existieren nicht ohne das Ganze**
 - Wird das Ganze gelöscht, werden die Teile mitgelöscht
