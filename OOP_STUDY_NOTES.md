@@ -479,4 +479,4 @@ Wenn in einer Aufgabe steht *„Stichworte: Spezialisierung, Generalisierung, ab
 | 6–7 BE | Mehrteilige, vollständige Beschreibung aller Aspekte | ~10–15 Min |
 
 **Grundregel: 1 BE ≈ 1 inhaltlich korrekte, relevante Aussage.**  
-Nicht mehr schreiben als gefordert — irrelevante Aussagen kosten keine Punkte, stehlen aber Zeit.
+Nicht mehr schreiben als gefordert — irrelevante Aussagen kosten keine Punkte, stehlen aber Zeit. Bei Unsicherheit, kann es jedoch sinvoll sein eine zusätzliche zu erwähnen, falls existent.
