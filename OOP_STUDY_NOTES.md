@@ -42,22 +42,22 @@ Ein AWD modelliert die **Anforderungen an ein System aus Benutzersicht**. Es bes
 ### `<<include>>` vs. `<<extend>>`
 
 **`<<include>>` — Muss-Beziehung:**
-- AF A inkludiert AF B → B wird **immer** ausgeführt, wenn A ausgeführt wird
+- AF `A` inkludiert AF `B` → `B` wird **immer** ausgeführt, wenn `A` ausgeführt wird
 - Zweck: Gemeinsame Teilfunktionalität mehrerer Anwendungsfälle auslagern
-- Der Pfeil zeigt auf den **inkludierten** Anwendungsfall (B)
+- Der Pfeil zeigt auf den **inkludierten** Anwendungsfall (`B`)
 - Beispiel: „Ticket kaufen" inkludiert immer „Anmelden"
 
 **`<<extend>>` — Kann-Beziehung:**
-- AF B extended AF A → B wird **nur bei Erfüllung einer bestimmten Bedingung** ausgeführt
+- AF `B` extended AF `A` → `B` wird **nur bei Erfüllung einer bestimmten Bedingung** ausgeführt
 - Zweck: Optionale Sonderfälle oder Erweiterungen modellieren
-- Der Pfeil zeigt auf den **erweiterten** Anwendungsfall (A)
+- Der Pfeil zeigt auf den **erweiterten** Anwendungsfall (`A`)
 - Beispiel: „Reservierung stornieren" extended „Zahlung überwachen" — nur wenn keine Zahlung eingegangen ist
 
 **Eselsbrücke:** include = immer (Muss); extend = eventuell (Kann)
 
 ### Generalisierung zwischen Akteuren
 
-Wenn Akteur B eine Generalisierung von Akteur A ist, kann B **alle Anwendungsfälle von A ausführen**, zusätzlich zu seinen eigenen. Der Hohlpfeil zeigt auf den allgemeineren Akteur (A).
+Wenn Akteur `B` eine Generalisierung von Akteur `A` ist, kann `B` **alle Anwendungsfälle von `A` ausführen**, zusätzlich zu seinen eigenen. Der Hohlpfeil zeigt auf den allgemeineren Akteur (`A`).
 
 Beispiel: Akteur „Mitarbeiter" ist Spezialisierung von „Mitglied" → Mitarbeiter kann alles, was ein Mitglied kann, plus „Rechnungen ausstellen".
 
@@ -93,10 +93,10 @@ Wenn eine Klasse verbal beschrieben werden soll, folgt man immer derselben Struk
 ### Assoziationen beschreiben
 
 **Unidirektionale Assoziation:**
-> „Klasse A kennt Klasse B (Rollenname: `b`). Klasse B kennt A nicht — die Assoziation ist nicht rückwärts navigierbar."
+> „Klasse `A` kennt Klasse `B` (Rollenname: _`b`_). Klasse `B` kennt `A` nicht — die Assoziation ist nicht rückwärts navigierbar."
 
 **Bidirektionale Assoziation:**
-> „Zwischen A und B besteht eine beidseitig navigierbare Assoziation. A kennt B (Rolle: `b`) und B kennt A (Rolle: `a`)."
+> „Zwischen `A` und `B` besteht eine beidseitig navigierbare Assoziation. `A` kennt `B` (Rolle: _`b`_) und `B` kennt `A` (Rolle: _`a`_)."
 
 **Multiplizität:**
 
