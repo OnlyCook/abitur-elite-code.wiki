@@ -28,6 +28,7 @@ Abiturhilfe
 
 ### OOP-Abiturhilfe
 - [Java Themenanalyse](https://onlycook.github.io/abitur-elite-code/pi-abi-oop-statistik.html) (Statistiken zu den Abiturprüfungen)  
+- [UML-Sequenzdiagramme](https://onlycook.github.io/abitur-elite-code/pi-abi-oop-sequence-diagrams.html) (Leitfaden zu den Sequenzdiagramm-Aufgaben des OOP-Teils) 
 - [OOP Ausarbeitungsaufgaben](https://onlycook.github.io/abitur-elite-code/pi-abi-oop-elaboration.html) (Analyse der Textaufgaben zum Programmierteil) 
 - [OOP Lernzettel 2026](OOP_STUDY_NOTES) (Lernzettel zu den OOP Ausarbeitungsaufgaben)  
 - [Java Cheat Sheet](https://onlycook.github.io/abitur-elite-code/pi-abi-oop-cheatsheet.html) (Muster der Programmier-Abituraufgaben analysiert)  
