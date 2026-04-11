@@ -1,3 +1,5 @@
+⚠ **Hinweis zur Qualität:** Die Erklärungen zu den Lösungen wurden von KI erstellt (ausgeschlossen sind die Lösungen selbst). Trotz sorgfältiger Prüfung können einzelne Einträge fehlerhaft, unvollständig oder halluziniert sein (obwohl "Mache keine Fehler." aufgefordert wurde).
+
 Eine Liste aller Lösungen zu den SQL-Levels.
 
 ## Sektion 1: SQL Grundlagen
