@@ -19,7 +19,7 @@
 ```csharp
 public class Tier
 {
-    private int alter = 5;
+    private int alter;
  
     public int GetAlter()
     {
