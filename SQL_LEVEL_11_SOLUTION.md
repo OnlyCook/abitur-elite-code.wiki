@@ -1,4 +1,4 @@
-# Level S11 – Musterlösung: Bücher und Autoren II
+# Level S11 – Musterlösung: Modernes Verbinden
 
 <p align="center">
   <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/SQL_LEVEL_10_SOLUTION">
