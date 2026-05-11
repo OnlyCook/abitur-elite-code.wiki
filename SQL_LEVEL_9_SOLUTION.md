@@ -1,4 +1,4 @@
-# Level S9 – Musterlösung: Autorsuche
+# Level S9 – Musterlösung: Der Schlüssel zum Erfolg
 
 <p align="center">
   <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/SQL_LEVEL_8_SOLUTION">
