@@ -1,4 +1,4 @@
-# Level S10 – Musterlösung: Bücher und Autoren
+# Level S10 – Musterlösung: Die erste Verbindung
 
 <p align="center">
   <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/SQL_LEVEL_9_SOLUTION">
