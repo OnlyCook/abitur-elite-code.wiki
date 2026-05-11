@@ -1,5 +1,5 @@
 # Level S10 – Musterlösung: Die erste Verbindung
-
+ 
 <p align="center">
   <a href="https://github.com/OnlyCook/abitur-elite-code/wiki/SQL_LEVEL_9_SOLUTION">
     <img src="https://img.shields.io/badge/←%20Zurück-Level%209-2ea44f" />
@@ -13,64 +13,66 @@
 </p>
 
 ## Lösung
-
+ 
 ```sql
-SELECT titel, nachname
+SELECT Buch.titel, Autor.nachname
 FROM Buch, Autor
-WHERE Buch.autorid_fk = Autor.id
+WHERE Buch.autorid_FK = Autor.id
 ```
-
+ 
 ---
-
+ 
 ## Erklärung
-
-### Warum überhaupt mehrere Tabellen?
-
-In einer Datenbank werden zusammengehörige Informationen bewusst auf mehrere Tabellen aufgeteilt. Der `nachname` eines Autors steht in `Autor`, der `titel` eines Buches in `Buch`. Das hat einen guten Grund: Wenn ein Autor drei Bücher geschrieben hat, müsste sein Name sonst dreimal gespeichert werden – einmal pro Buch. Bei einer Namensänderung müsste man ihn dann an drei Stellen anpassen. Stattdessen speichert `Buch` nur einen Verweis auf den zugehörigen Autor.
-
-Damit du trotzdem Daten aus beiden Tabellen gleichzeitig abfragen kannst, musst du sie miteinander **verknüpfen**.
-
+ 
+### Das kartesische Produkt – was passiert ohne Bedingung?
+ 
+Wenn du im `FROM` zwei Tabellen angibst, kombiniert SQL zunächst **jede Zeile der ersten Tabelle mit jeder Zeile der zweiten**. Das nennt sich **kartesisches Produkt**.
+ 
+Mit den Daten aus diesem Level sieht das so aus:
+ 
+| Buch.titel       | Autor.nachname |
+|------------------|----------------|
+| Faust            | Goethe         |
+| Faust            | Kafka          |
+| Die Verwandlung  | Goethe         |
+| Die Verwandlung  | Kafka          |
+| Der Prozess      | Goethe         |
+| Der Prozess      | Kafka          |
+ 
+Drei Bücher × zwei Autoren = sechs Zeilen – und die meisten davon sind Unsinn. "Faust" von Kafka hat nie existiert.
+ 
 ---
-
-### Mehrere Tabellen in FROM
-
-Um auf zwei Tabellen gleichzeitig zuzugreifen, listest du sie in `FROM` durch ein Komma getrennt auf:
-
+ 
+### Der Implicit Join – mit WHERE filtern
+ 
+Um nur die sinnvollen Kombinationen zu behalten, verknüpft man die Bedingung direkt im `WHERE`:
+ 
 ```sql
-FROM Buch, Autor
+WHERE Buch.autorid_FK = Autor.id
 ```
-
-Damit hat SQL aber noch nicht gewusst, welche Zeile aus `Buch` zu welcher Zeile aus `Autor` gehört. Ohne weitere Angabe würde es einfach jede Zeile aus `Buch` mit jeder Zeile aus `Autor` kombinieren – also ein sogenanntes **Kreuzprodukt**. Bei 100 Büchern und 20 Autoren wären das 2000 Zeilen, die meisten davon völlig sinnlos.
-
+ 
+Das bedeutet: Behalte nur die Zeilen, bei denen der Fremdschlüssel des Buches mit dem Primärschlüssel des Autors übereinstimmt. SQL streicht damit alle Kombinationen heraus, die keine echte Verbindung darstellen – übrig bleiben:
+ 
+| Buch.titel       | Autor.nachname |
+|------------------|----------------|
+| Faust            | Goethe         |
+| Die Verwandlung  | Kafka          |
+| Der Prozess      | Kafka          |
+ 
+Diese Schreibweise – zwei Tabellen im `FROM`, Verknüpfung im `WHERE` – nennt sich **impliziter Join** (Implicit Join). Sie ist älter und in vielen Abituraufgaben anzutreffen.
+ 
 ---
-
-### Die Verknüpfungsbedingung in WHERE
-
-Damit nur die sinnvollen Kombinationen übrig bleiben, gibst du in `WHERE` an, wie die beiden Tabellen zusammengehören:
-
+ 
+### Tabelle.spalte – warum die Punkt-Schreibweise?
+ 
+Sobald mehrere Tabellen im Spiel sind, kann Mehrdeutigkeit entstehen: Beide Tabellen `Buch` und `Autor` haben eine Spalte namens `id`. Schreibst du nur `id`, weiß SQL nicht, welche du meinst, und wirft einen Fehler.
+ 
+Mit der Punkt-Schreibweise `Tabelle.spalte` ist das eindeutig:
+ 
 ```sql
-WHERE Buch.autorid_fk = Autor.id
+Buch.autorid_FK   -- die Spalte 'autorid_FK' aus der Tabelle Buch
+Autor.id          -- die Spalte 'id' aus der Tabelle Autor
 ```
-
-Das bedeutet: Kombiniere nur die Zeilen, bei denen der Wert in `Buch.autorid_fk` mit dem Wert in `Autor.id` übereinstimmt. Aus 2000 potenziellen Kombinationen werden so nur die wirklich zusammengehörigen Paare – jedes Buch mit seinem richtigen Autor.
-
----
-
-### Fremdschlüssel und Primärschlüssel
-
-`Autor.id` ist der **Primärschlüssel** der Tabelle `Autor` – ein eindeutiger Wert, der jeden Autor unverwechselbar identifiziert.
-
-`Buch.autorid_fk` ist ein **Fremdschlüssel** – eine Spalte in `Buch`, die auf den Primärschlüssel einer anderen Tabelle verweist. Das `_fk` im Namen steht für *foreign key* (Fremdschlüssel) und macht deutlich, dass dieser Wert aus einer anderen Tabelle stammt. Über diesen Verweis weiß die Datenbank, welcher Autor zu welchem Buch gehört.
-
----
-
-### Tabellenname.Spaltenname
-
-Sobald du mit mehreren Tabellen arbeitest, kann es vorkommen, dass zwei Tabellen eine Spalte mit demselben Namen haben. Um Verwechslungen zu vermeiden, schreibst du den Tabellennamen mit einem Punkt davor:
-
-```sql
-Buch.autorid_fk
-Autor.id
-```
-
-Bei `titel` und `nachname` ist das hier nicht nötig, weil diese Spalten jeweils nur in einer der beiden Tabellen vorkommen. Bei `id` hingegen könnte es beide Tabellen betreffen – deshalb ist `Autor.id` hier eindeutig und wichtig. Es ist generell eine gute Gewohnheit, bei Abfragen über mehrere Tabellen immer den Tabellennamen dazuzuschreiben.
+ 
+Auch bei Spalten, die nur in einer Tabelle vorkommen – wie `titel` oder `nachname` – ist es guter Stil, sie mit dem Tabellennamen zu präfixieren. So ist auf den ersten Blick erkennbar, wo jede Information herkommt.
+ 
