@@ -2,10 +2,7 @@
 
 > Abitur Vorbereitung für _Praktische Informatik_ (Hessen)
 
----
-
-## Allgemein
-- [[Home]]
+[[Home]]
 
 ---
 
