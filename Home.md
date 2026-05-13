@@ -15,6 +15,9 @@ Dokumentation, Guides & Hilfestellungen
 - **Q: Wo finde ich die Lösungen zu den jeweiligen Levels?**  
 - A: [Hier](https://github.com/OnlyCook/abitur-elite-code/blob/main/py/LEVEL_CODES.md) findest du alles auf einen Blick. Genauer: [C#](https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_SOLUTIONS) und [SQL](https://github.com/OnlyCook/abitur-elite-code/wiki/SQL_LEVEL_SOLUTIONS).  
 <br></br>
+- **Q: Wie kann ich meinen Fortschritt auf einen anderen Computer bringen?**  
+- A: Gehe in die Einstellungen (Zahnrad oben rechts), dann kannst du unter `Daten` deinen Fortschritt mithilfe eines Codes sichern (Computer 1) oder wiederherstellen (Computer 2).  
+<br></br>
 - **Q: Welche Einstellungen werden empfohlen?**  
 - A:  
   1. Unter `Editor` → ✓ "Syntax-Hervorhebung" und ✓ "Autovervollständiung" (beides für C# und SQL). _Das wird (zumindest anfangs) Zeit und Stress sparen._  
