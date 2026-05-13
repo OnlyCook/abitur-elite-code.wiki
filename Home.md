@@ -16,7 +16,7 @@ Dokumentation, Guides & Hilfestellungen
 - A: [Hier](https://github.com/OnlyCook/abitur-elite-code/blob/main/py/LEVEL_CODES.md) findest du alles auf einen Blick. Genauer: [C#](https://github.com/OnlyCook/abitur-elite-code/wiki/CS_LEVEL_SOLUTIONS) und [SQL](https://github.com/OnlyCook/abitur-elite-code/wiki/SQL_LEVEL_SOLUTIONS).  
 <br></br>
 - **Q: Wie kann ich meinen Fortschritt auf einen anderen Computer bringen?**  
-- A: Gehe in die Einstellungen (Zahnrad oben rechts), dann kannst du unter `Daten` deinen Fortschritt mithilfe eines Codes sichern (Computer 1) oder wiederherstellen (Computer 2).  
+- A: Gehe in die Einstellungen (Zahnrad oben rechts), dann kannst du unter `Daten` deinen Fortschritt mithilfe eines Codes sichern (Computer 1) oder wiederherstellen (Computer 2). _Tipp_: Wenn beide Computer Internet haben, wird der Kurz-Code empfohlen, von dem du einfach ein Bild machen kannst.  
 <br></br>
 - **Q: Welche Einstellungen werden empfohlen?**  
 - A:  
