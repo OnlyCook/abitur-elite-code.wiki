@@ -54,7 +54,7 @@ Die explizite Variante mit Spaltenliste ist deshalb empfehlenswerter und wird im
 
 Ein wichtiger Unterschied beim Einfügen von Werten:
 
-- **Textwerte** (Strings) müssen in **(einfachen) Anführungszeichen** stehen: `'Leon'`
+- **Textwerte** (Strings) müssen in **einfachen Anführungszeichen** stehen: `'Leon'`
 - **Zahlen** werden ohne Anführungszeichen geschrieben: `10`, `12`
 
 Das gilt genauso wie bei `WHERE`-Bedingungen, die du aus den vorherigen Leveln bereits kennst.
