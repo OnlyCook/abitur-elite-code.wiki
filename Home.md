@@ -22,9 +22,8 @@ Dokumentation, Guides & Hilfestellungen
 - A:  
   1. Unter `Editor` → ✓ "Syntax-Hervorhebung" und ✓ "Autovervollständiung" (beides für C# und SQL). _Das wird (zumindest anfangs) Zeit und Stress sparen._  
   2. Unter `Daten` → ✓ "Portable Mode" wenn auf einem Schulcomputer, ansonsten ✗. _Auf Schul-PCs kannst du dann deinen Speicherstand nicht übertragen. Auf **Linux/macOS** deaktiviert lassen, damit das Aktualisieren leichter fällt._  
-  3. Unter `Updates` → ✓ "Beim Start automatisch nach Updates suchen". _Zieht unter 5kB Datenvolumen und entlastet dich_.  
-  4. Unter `Sonstiges` → ✓ "SQL Anti-Spoiler Modus". _Der Titel kann manchmal ein wenig zu viel verraten._
-  5. Extra: Unter `Sonstiges` → ✓ "Community Features" und dann mit einem GitHub-Account anmelden. _Dadurch kannst du intern Level bewerten sowie kommentieren und die von anderen sehen._
+  3. Unter `Sonstiges` → ✓ "SQL Anti-Spoiler Modus". _Der Titel kann manchmal ein wenig zu viel verraten._
+  4. Extra: Unter `Sonstiges` → ✓ "Community Features" und dann mit einem GitHub-Account anmelden. _Dadurch kannst du intern Level bewerten sowie kommentieren und die von anderen sehen._
 
 <h2 align="center">
 Abiturhilfe
