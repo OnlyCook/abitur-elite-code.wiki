@@ -20,7 +20,7 @@ Dokumentation, Guides & Hilfestellungen
 <br></br>
 - **Q: Welche Einstellungen werden empfohlen?**  
 - A:  
-  1. Unter `Editor` → ✓ "Syntax-Hervorhebung" und ✓ "Autovervollständiung" (beides für C# und SQL). _Das wird (zumindest anfangs) Zeit und Stress sparen. Kann aber für mangelnde Vorbereitung sorgen, da man Papier in Klausuren nutzt._  
+  1. Unter `Editor` → ✓ "Syntax-Hervorhebung" und ✓ "Autovervollständiung" (beides für C# und SQL). _Das wird (zumindest anfangs) Zeit und Stress sparen. Kann aber für mangelnde Vorbereitung sorgen, da man Papier nutzen soll._  
   2. Unter `Daten` → ✓ "Portable Mode" wenn auf einem Schulcomputer, ansonsten ✗. _Auf Schul-PCs kannst du dann deinen Speicherstand nicht übertragen. Auf **Linux/macOS** deaktiviert lassen, damit das Aktualisieren leichter fällt._  
   3. Unter `Sonstiges` → ✓ "SQL Anti-Spoiler Modus". _Der Titel kann manchmal ein wenig zu viel verraten._
   4. Extra: Unter `Sonstiges` → ✓ "Community Features" und dann mit einem GitHub-Account anmelden. _Dadurch kannst du intern Level bewerten sowie kommentieren und die von anderen sehen._
