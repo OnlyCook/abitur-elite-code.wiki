@@ -59,11 +59,11 @@ ORDER BY titel DESC  -- absteigend, also Z nach A
 
 ### Anführungszeichen bei Textwerten
 
-Textwerte in `WHERE`-Bedingungen sollten in **einfachen** Anführungszeichen stehen, _müssen dies aber nicht explizit_.
+Textwerte in `WHERE`-Bedingungen müssen in **einfachen** Anführungszeichen stehen.
 
 ```sql
 WHERE autor = 'Kafka'   -- ✓ korrekt
-WHERE autor = "Kafka"   -- ✗/✓ ungültig in manchen DBMS, jedoch gültig in MySQL
+WHERE autor = "Kafka"   -- ✗/✓ ungültig in manchen DBMS (wie MySQL)
 ```
 
 Doppelte Anführungszeichen sind in manchen Datenbanksystemen für Spaltennamen reserviert. Im Standard – und im Abitur – gilt: Strings lieber mit `'...'`.
