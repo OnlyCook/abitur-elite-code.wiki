@@ -76,7 +76,7 @@ Der Prompt instruiert die KI, folgende Regeln zu beachten:
    - **DML** (`IsDmlMode: true`, für `INSERT`, `UPDATE`, `DELETE`): Spieler verändert Daten → eine zusätzliche `VerificationQuery` prüft den Datenbankzustand danach
 4. **Spalten-Striktheit:**
    - Spaltennamen sind standardmäßig flexibel (Spieler kann eigene Alias-Namen nutzen)
-   - Wenn ein exakter Alias erzwungen werden soll (z. B. `AS Gesamtwert`), muss `StrictName: true` gesetzt werden
+   - Wenn ein exakter Alias erzwungen werden soll (z. B. `AS Gesamtwert`), muss dieser in einfache Anführungszeichen gesetzt werden (z. B. 'Gesamtwert')
 5. **MySQL-Emulation:**
    - Die App läuft auf SQLite, emuliert aber MySQL-Funktionen: `CONCAT`, `YEAR`, `MONTH`, `DAY`, `DATEDIFF`, `DATE_ADD`, `NOW()`, `CURDATE()`
    - Variablen (`SET @var = ...;`) werden ebenfalls unterstützt
