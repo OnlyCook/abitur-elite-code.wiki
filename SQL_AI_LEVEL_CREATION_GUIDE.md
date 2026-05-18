@@ -46,12 +46,12 @@ Die App ist spezifisch auf das **Landesabitur Hessen (Praktische Informatik)** a
  
 ### Formatierungs-Features der App
  
-Die KI nutzt diese Features in `Description` und `MaterialDocs`:
+Die KI nutzt diese Features in `Description` und `Materials`:
  
 - **Fetter Text:** `**Wichtig**`
 - **Highlight (Blau):** `[Tabellenname]` oder `[spaltenname]`
 - **Code-Block:** `{| SELECT * FROM Tabelle |}`
-- **Hinweise (Nur in `MaterialDocs`):**
+- **Hinweise (Nur in `Materials`):**
 ```
 start-hint: Titel
 Inhalt...
@@ -72,8 +72,8 @@ Der Prompt instruiert die KI, folgende Regeln zu beachten:
    - Primärschlüssel werden mit `<<key>>` annotiert
    - PlantUML verwendet `@startchen` / `@endchen`
 3. **Validierungs-Modi:**
-   - **SELECT**: Spieler liest Daten aus → Ergebnis direkt mit Musterlösung verglichen
-   - **DML** (`INSERT`, `UPDATE`, `DELETE`): Spieler verändert Daten → eine zusätzliche `VerificationQuery` prüft den Datenbankzustand danach
+   - **SELECT** (`IsDmlMode: false`): Spieler liest Daten aus → Ergebnis direkt mit Musterlösung verglichen
+   - **DML** (`IsDmlMode: true`, für `INSERT`, `UPDATE`, `DELETE`): Spieler verändert Daten → eine zusätzliche `VerificationQuery` prüft den Datenbankzustand danach
 4. **Spalten-Striktheit:**
    - Spaltennamen sind standardmäßig flexibel (Spieler kann eigene Alias-Namen nutzen)
    - Wenn ein exakter Alias erzwungen werden soll (z. B. `AS Gesamtwert`), muss `StrictName: true` gesetzt werden
@@ -114,8 +114,8 @@ Language: German (unless specified otherwise).
    - Relationship tables: lowercase (e.g. beinhaltet, besteht_aus)
  
 3. **Validation Mode – choose one:**
-   - **SELECT** (default): Player writes a SELECT query. Result is compared row-by-row with ExpectedResult.
-   - **DML** (UPDATE / INSERT / DELETE): Player modifies data. Set ValidationMode to "DML" and provide a VerificationQuery (a SELECT run AFTER the player's DML to check the new state).
+   - **SELECT** (default): Player writes a SELECT query. Set `IsDmlMode: false`. Result is compared row-by-row with ExpectedResult.
+   - **DML** (UPDATE / INSERT / DELETE): Player modifies data. Set `IsDmlMode: true` and provide a VerificationQuery (a SELECT run AFTER the player's DML to check the new state).
  
 4. **ExpectedSchema (column definitions):**
    - List every expected output column with: Name, Type (e.g. INT, VARCHAR(255), DOUBLE), and StrictName.
@@ -137,15 +137,15 @@ Language: German (unless specified otherwise).
    - Only include FK attributes in diagrams for simpler levels. For advanced/Abitur levels, omit them (student must derive them).
  
 7. **Relational Model (Schema Display):**
-   - Provide RTables with RColumns for each table.
+   - Provide InitialRelationalModel with Columns for each table.
    - Mark IsRelationalModelReadOnly: true for standard levels (player sees the schema, can't edit).
    - Set IsRelationalModelReadOnly: false only for normalization tasks where the player must build the schema themselves.
  
-8. **App Formatting Syntax (use in Description and MaterialDocs):**
+8. **App Formatting Syntax (use in Description and Materials):**
    - Bold: **text**
    - Highlight (blue): [TableName] or [columnName]
    - Inline code: {| SQL snippet |}
-   - Hints (MaterialDocs only):
+   - Hints (Materials only):
      start-hint: Title
      Content
      :end-hint
@@ -164,12 +164,12 @@ Output ONLY valid JSON representing a `.eliteslvldraft` file. Calculate the file
   "Name": "Die Buch-Suche",
   "Author": "AI Designer",
   "Description": "Ermittle den [titel] und den [preis] aller Bücher, die weniger als 9.00 Euro kosten.",
-  "MaterialDocs": "start-hint: WHERE-Klausel\nMit WHERE kannst du Zeilen filtern.\nBeispiel: {| WHERE preis < 10 |}\n:end-hint",
+  "Materials": "start-hint: WHERE-Klausel\nMit WHERE kannst du Zeilen filtern.\nBeispiel: {| WHERE preis < 10 |}\n:end-hint",
   "Prerequisites": ["SELECT", "WHERE"],
-  "ValidationMode": "SELECT",
   "SetupScript": "CREATE TABLE Buch (bid INTEGER PRIMARY KEY, titel VARCHAR(255), autor VARCHAR(255), preis DOUBLE);\nINSERT INTO Buch VALUES (1, 'Faust', 'Goethe', 9.99);\nINSERT INTO Buch VALUES (2, 'Die Verwandlung', 'Kafka', 5.50);\nINSERT INTO Buch VALUES (3, 'Der Prozess', 'Kafka', 8.90);",
-  "SolutionQuery": "SELECT titel, preis FROM Buch WHERE preis < 9.00;",
+  "IsDmlMode": false,
   "VerificationQuery": "",
+  "SampleSolution": "SELECT titel, preis FROM Buch WHERE preis < 9.00;",
   "ExpectedSchema": [
     { "Name": "titel", "Type": "VARCHAR(255)", "StrictName": false },
     { "Name": "preis", "Type": "DOUBLE", "StrictName": false }
@@ -179,7 +179,7 @@ Output ONLY valid JSON representing a `.eliteslvldraft` file. Calculate the file
     ["Der Prozess", "8.9"]
   ],
   "IsRelationalModelReadOnly": true,
-  "RTables": [
+  "InitialRelationalModel": [
     {
       "Name": "Buch",
       "Columns": [
@@ -190,7 +190,8 @@ Output ONLY valid JSON representing a `.eliteslvldraft` file. Calculate the file
       ]
     }
   ],
-  "PlantUMLSource": "@startchen\nentity Buch {\n    bid <<key>>\n    titel\n    autor\n    preis\n}\n@endchen",
+  "PlantUmlSource": "@startchen\nentity Buch {\n    bid <<key>>\n    titel\n    autor\n    preis\n}\n@endchen",
+  "PlantUmlSvgContent": "",
   "QuickGenerate": true
 }
  
@@ -200,7 +201,7 @@ Output ONLY valid JSON representing a `.eliteslvldraft` file. Calculate the file
 - [ ] Multiplicities are flipped (cardinality placed next to the entity it describes)
 - [ ] ExpectedResult uses dot as decimal separator (invariant culture)
 - [ ] StrictName: true is only set for columns the task explicitly names (e.g. "AS Gesamtwert")
-- [ ] For DML tasks: VerificationQuery is a SELECT that checks the database state AFTER the player's query
+- [ ] For DML tasks: `IsDmlMode: true` is set and VerificationQuery is a SELECT that checks the database state AFTER the player's query
 - [ ] MySQL syntax used in all SQL fields (not SQLite syntax)
 - [ ] No FK columns in ER diagrams for advanced/Abitur levels
  
@@ -246,7 +247,7 @@ Diese Fehler passieren erfahrungsgemäß öfter. Wenn etwas nicht funktioniert, 
 |---|---|---|
 | Dezimalzahlen stimmen nicht überein | KI nutzt Komma statt Punkt (z. B. `"5,5"` statt `"5.5"`) | KI anweisen: *"Nutze invariant culture für alle Zahlen im ExpectedResult"* |
 | Spaltenanzahl falsch | ExpectedSchema enthält mehr oder weniger Einträge als die Musterlösung zurückgibt | Musterlösung und ExpectedSchema manuell abgleichen |
-| DML-Task schlägt immer fehl | VerificationQuery fehlt oder ist leer | Sicherstellen, dass eine passende SELECT-Abfrage als VerificationQuery gesetzt ist |
+| DML-Task schlägt immer fehl | VerificationQuery fehlt oder ist leer | Sicherstellen, dass `IsDmlMode: true` gesetzt und eine passende SELECT-Abfrage als VerificationQuery eingetragen ist |
 | Fremdschlüssel-Namen stimmen nicht | KI benennt FK mit Suffix wie `_id` | Explizit mitteilen: *"FK trägt exakt denselben Namen wie der PK"* |
 | ER-Diagramm zeigt falsche Multiplicities | KI nutzt Standard-Chen statt umgekehrter Abitur-Notation | Prompt erneut einfügen und explizit auf die Flipped-Notation hinweisen |
 | MySQL-Syntax schlägt fehl | KI nutzt SQLite-Funktionen wie `strftime` | Darauf hinweisen: *"Nutze MySQL-Syntax, die App konvertiert automatisch"* |
