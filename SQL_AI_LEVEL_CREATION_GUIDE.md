@@ -215,8 +215,8 @@ Acknowledge this prompt by saying: "Abitur Elite Code SQL Designer ready. Please
 ### Schnellmethode
  
 1. Kopiere den **JSON-Code**, den die KI generiert hat, in deine Zwischenablage.
-2. Öffne die App und wechsle in den **SQL-Modus**. Klicke oben links auf `LEVEL WÄHLEN`, dann auf das **Plus-Symbol** (`+`).
-3. Klicke unten links auf **"KI Import Modus"**.
+2. Öffne die App und wechsle in den **SQL-Modus**. Klicke oben links auf `LEVEL WÄHLEN`, dann auf `Eigene Level`.  
+3. Klicke auf das **Plus-Symbol** (`+`) und unten links auf **"KI Import Modus"**.  
 4. Nutze das **Import-Icon** (blaues Clipboard-Symbol), um den JSON-Code einzufügen.
    - *Hinweis:* Falls links daneben eine Fehlermeldung erscheint, kopiere diese direkt zurück an die KI, damit sie den Code korrigiert.
 5. Klicke auf **"Erstellen"**. Die App legt eine `.eliteslvldraft`-Datei im `levels`-Ordner an.
