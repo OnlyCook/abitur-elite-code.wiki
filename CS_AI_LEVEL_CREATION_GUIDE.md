@@ -315,7 +315,7 @@ Acknowledge this prompt by saying: "Abitur Elite Code Designer ready. Please tel
 ### Schnellmethode
  
 1. Kopiere den **JSON-Code**, den die KI generiert hat, in deine Zwischenablage.  
-2. Klicke in der App oben links im C# Modus auf `LEVEL WÄHLEN`, dann auf `Eigene Level`.  
+2. Klicke in der App oben links im C# Modus auf `LEVEL WÄHLEN`, dann unten auf `Eigene Levels`.  
 3. Klicke auf das **Plus-Symbol** (`+`) und unten links auf **"KI Import Modus"**.  
 4. Nutze das **Import-Icon** (blaues Clipboard-Symbol), um den Code einzufügen.  
    - *Hinweis:* Falls links daneben eine Fehlermeldung erscheint, kannst du diese über das **Kopier-Icon** direkt an die KI zurückgeben, damit sie den Code korrigiert.  
