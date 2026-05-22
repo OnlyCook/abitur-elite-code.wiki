@@ -221,7 +221,7 @@ Acknowledge this prompt by saying: "Abitur Elite Code SQL Designer ready. Please
    - *Hinweis:* Falls links daneben eine Fehlermeldung erscheint, kopiere diese direkt zurück an die KI, damit sie den Code korrigiert.
 5. Klicke auf **"Erstellen"**. Die App legt eine `.eliteslvldraft`-Datei im `levels`-Ordner an.
 6. Dein Level-Entwurf erscheint grün in der Liste. Klicke auf das **Zauberstab-Symbol** des Entwurfs.
-7. **Erfolg:** Das Level wurde validiert und als `.eliteslvl`-Datei exportiert. Du kannst es sofort starten!
+7. **Erfolg** (✓)**:** Das Level wurde validiert und als `.eliteslvl`-Datei exportiert. Du kannst es sofort starten!
 8. **Bei Fehler:** Erscheint ein `!`, gab es Probleme beim Export. Nutze die [Alternative Methode](#alternative-methode-manueller-export) oder kopiere die Fehlermeldung für die KI.
 ---
  
@@ -231,7 +231,7 @@ Falls der Zauberstab-Export fehlschlägt oder du den Code im Designer anpassen m
  
 1. Folge den Schritten 1–5 der Schnellmethode.
 2. Klicke auf das **Stift-Symbol** (`✎`) beim Entwurf, um den SQL-Designer zu öffnen.
-3. Wechsle zum Editor **Musterlösung** und trage dort die korrekte SQL-Abfrage ein (bzw. prüfe, ob die KI sie korrekt eingetragen hat).
+3. Wechsle zum Editor **Musterlösung** (Pfeil-Symbol) und trage dort die korrekte SQL-Abfrage ein (bzw. prüfe, ob die KI sie korrekt eingetragen hat).
 4. Klicke oben rechts auf den grünen Button **`▶ AUSFÜHREN`**.
 5. Die Konsole sollte anzeigen: `✓ DESIGNER TEST BESTANDEN!`
    - Falls ein Fehler erscheint, kopiere ihn und gib ihn der KI zur Korrektur.
