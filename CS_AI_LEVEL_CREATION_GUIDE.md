@@ -314,43 +314,29 @@ Acknowledge this prompt by saying: "Abitur Elite Code Designer ready. Please tel
  
 ### Schnellmethode
  
-1. Kopiere den **JSON-Code**, den die KI generiert hat, in deine Zwischenablage.
- 
-2. Klicke in der App oben links im C# Modus auf `LEVEL WÄHLEN`, dann auf das **Plus-Symbol** (`+`).
- 
-3. Klicke unten links auf **"KI Import Modus"**.
- 
-4. Nutze das **Import-Icon** (blaues Clipboard-Symbol), um den Code einzufügen.
-   - *Hinweis:* Falls links daneben eine Fehlermeldung erscheint, kannst du diese über das **Kopier-Icon** direkt an die KI zurückgeben, damit sie den Code korrigiert.
- 
-5. Klicke auf **"Erstellen"**. Die App erstellt nun automatisch eine `.elitelvldraft`-Datei im `levels`-Ordner.
- 
-6. Dein Level-Entwurf erscheint nun grün in der Liste. Klicke auf das **Zauberstab-Symbol** des Entwurfs.
- 
-7. **Erfolg:** Das Level wurde validiert und als fertige `.elitelvl`-Datei exportiert. Du kannst es sofort starten!
- 
-8. **Bei Fehler:** Erscheint ein `!`, gab es Probleme beim Export. Nutze die [Alternative Methode](#alternative-methode-manueller-export) oder kopiere die Fehlermeldung aus der Konsole für die KI.
+1. Kopiere den **JSON-Code**, den die KI generiert hat, in deine Zwischenablage.  
+2. Klicke in der App oben links im C# Modus auf `LEVEL WÄHLEN`, dann auf `Eigene Level`.  
+3. Klicke auf das **Plus-Symbol** (`+`) und unten links auf **"KI Import Modus"**.  
+4. Nutze das **Import-Icon** (blaues Clipboard-Symbol), um den Code einzufügen.  
+   - *Hinweis:* Falls links daneben eine Fehlermeldung erscheint, kannst du diese über das **Kopier-Icon** direkt an die KI zurückgeben, damit sie den Code korrigiert.  
+5. Klicke auf **"Erstellen"**. Die App erstellt nun automatisch eine `.elitelvldraft`-Datei im `levels`-Ordner.  
+6. Dein Level-Entwurf erscheint nun grün in der Liste. Klicke auf das **Zauberstab-Symbol** des Entwurfs.  
+7. **Erfolg:** Das Level wurde validiert und als fertige `.elitelvl`-Datei exportiert. Du kannst es sofort starten!  
+8. **Bei Fehler:** Erscheint ein `!`, gab es Probleme beim Export. Nutze die [Alternative Methode](#alternative-methode-manueller-export) oder kopiere die Fehlermeldung aus der Konsole für die KI.  
  
 ---
  
 ### Alternative Methode (Manueller Export)
  
-Falls der Zauberstab-Export fehlschlägt oder du den Code im Designer anpassen möchtest:
- 
-1. Folge den Schritten 1–5 der Schnellmethode.
- 
-2. Klicke auf das **Stift-Symbol** (`✎`) beim Entwurf, um den Designer zu öffnen.
- 
-3. Scrolle nach unten zur TextBox **"Musterlösung / Test-Code"** und drücke rechts auf das **Pfeil-Symbol**, um den Test-Code in den Editor zu laden.
- 
-4. Klicke oben rechts auf den grünen Button **`▸ AUSFÜHREN`**.
- 
-5. Die Konsole sollte anzeigen: `✓ DESIGNER TEST BESTANDEN`
-   - Falls ein `KOMPILIERFEHLER` erscheint, kopiere diesen für die KI zur Fehlerbehebung.
- 
-6. Sobald der Test bestanden ist, wird der Button **"Exportieren"** (oben links) aktiv. Klicke darauf.
- 
-7. Fertig! Dein Level ist nun als `.elitelvl`-Datei einsatzbereit.
+Falls der Zauberstab-Export fehlschlägt oder du den Code im Designer anpassen möchtest:  
+1. Folge den Schritten 1–5 der Schnellmethode.  
+2. Klicke auf das **Stift-Symbol** (`✎`) beim Entwurf, um den Designer zu öffnen.  
+3. Scrolle nach unten zur TextBox **"Musterlösung / Test-Code"** und drücke rechts auf das **Pfeil-Symbol**, um den Test-Code in den Editor zu laden.  
+4. Klicke oben rechts auf den grünen Button **`▸ AUSFÜHREN`**.  
+5. Die Konsole sollte anzeigen: `✓ DESIGNER TEST BESTANDEN`  
+   - Falls ein `KOMPILIERFEHLER` erscheint, kopiere diesen für die KI zur Fehlerbehebung.  
+6. Sobald der Test bestanden ist, wird der Button **"Exportieren"** (oben links) aktiv. Klicke darauf.  
+7. Fertig! Dein Level ist nun als `.elitelvl`-Datei einsatzbereit.  
  
 ---
  
