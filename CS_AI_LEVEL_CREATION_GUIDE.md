@@ -321,7 +321,7 @@ Acknowledge this prompt by saying: "Abitur Elite Code Designer ready. Please tel
    - *Hinweis:* Falls links daneben eine Fehlermeldung erscheint, kannst du diese über das **Kopier-Icon** direkt an die KI zurückgeben, damit sie den Code korrigiert.  
 5. Klicke auf **"Erstellen"**. Die App erstellt nun automatisch eine `.elitelvldraft`-Datei im `levels`-Ordner.  
 6. Dein Level-Entwurf erscheint nun grün in der Liste. Klicke auf das **Zauberstab-Symbol** des Entwurfs.  
-7. **Erfolg:** Das Level wurde validiert und als fertige `.elitelvl`-Datei exportiert. Du kannst es sofort starten!  
+7. **Erfolg** (✓)**:** Das Level wurde validiert und als fertige `.elitelvl`-Datei exportiert. Du kannst es sofort starten!  
 8. **Bei Fehler:** Erscheint ein `!`, gab es Probleme beim Export. Nutze die [Alternative Methode](#alternative-methode-manueller-export) oder kopiere die Fehlermeldung aus der Konsole für die KI.  
  
 ---
