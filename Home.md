@@ -7,7 +7,7 @@ Dokumentation, Guides & Hilfestellungen
 </p> 
 
 - **Q: Wie installiere ich die App?**  
-- A: [Hierdurch](https://github.com/OnlyCook/abitur-elite-code?tab=readme-ov-file#------abitur-elite-code), falls das nicht funktioniert [hier](https://github.com/OnlyCook/abitur-elite-code/releases/latest) die Alternative. Details werden in der [README](https://github.com/OnlyCook/abitur-elite-code?tab=readme-ov-file#installation--start) erklärt.  
+- A: [Hierdurch](https://github.com/OnlyCook/abitur-elite-code?tab=readme-ov-file#------abitur-elite-code), falls das nicht funktioniert [hier](https://github.com/OnlyCook/abitur-elite-code/releases) die Alternative. Details werden in der [README](https://github.com/OnlyCook/abitur-elite-code?tab=readme-ov-file#installation--start) erklärt.  
 <br></br>
 - **Q: Wie aktualisiere ich die App?**  
 - A: Das wird in der [README](https://github.com/OnlyCook/abitur-elite-code?tab=readme-ov-file#update-anleitung) ausführlich erklärt.  
