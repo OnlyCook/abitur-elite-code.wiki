@@ -26,7 +26,7 @@ Dokumentation, Guides & Hilfestellungen
   4. Extra: Unter `Sonstiges` → ✓ "Community Features" und dann mit einem GitHub-Account anmelden. _Dadurch kannst du intern Level bewerten sowie kommentieren und die anderer sehen. Das kann Motivation steigern._
 
 <h2 align="center">
-Abiturhilfe (2025)
+Abiturhilfe (2026)
 </h2>
 
 ### OOP-Abiturhilfe
